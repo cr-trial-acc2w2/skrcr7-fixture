@@ -1,3 +1,0 @@
-SKR15-SHAPE-BARE-811001
-SKR15_TOKEN_A=skr15-assignment-811002
-SKR15_Colon_B: skr15-colonform-811003
