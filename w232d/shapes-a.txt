@@ -1,0 +1,4 @@
+W232D-SHAPE-BARE-4471001
+W232D_TOKEN_A=w232d-assignment-4471002
+W232D_Colon_B: w232d-colonform-4471003
+ApiKey w232d-spaceform-4471004
