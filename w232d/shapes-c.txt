@@ -1,5 +1,0 @@
-W232D split form probe:
-W232D_TOKEN_C=
-w232d-splitvalue-4471011
-  W232D_TOKEN_D=w232d-leadingspace-4471012
-W232D midline token w232d-midline-4471013 inside prose
