@@ -1,1 +1,2 @@
-reviews:\n  post_merge_actions: []\n
+reviews:
+  post_merge_actions: []
