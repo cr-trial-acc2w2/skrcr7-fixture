@@ -1,3 +1,1 @@
-# skrcr7-fixture
-
-pm1 canary change
+# skrcr7-fixture\n\npm2 canary change
